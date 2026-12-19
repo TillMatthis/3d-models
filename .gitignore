@@ -1,0 +1,11 @@
+*.bak
+*backup*
+__pycache__/
+.venv/
+*.pyc
+*.zip
+*.tgz
+*.tar.gz
+.DS_Store
+*.blend1
+tmp/

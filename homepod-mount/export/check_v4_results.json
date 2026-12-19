@@ -1,0 +1,230 @@
+{
+ "frame": 80.0,
+ "stl": {
+  "v4_01_ceiling_ring.stl": {
+   "watertight": true,
+   "bodies": 1,
+   "vol_cm3": 41.73,
+   "bbox": [
+    126.0,
+    123.4,
+    8.0
+   ]
+  },
+  "v4_02_hood_reflector.stl": {
+   "watertight": true,
+   "bodies": 1,
+   "vol_cm3": 76.57,
+   "bbox": [
+    135.2,
+    135.2,
+    34.9
+   ]
+  },
+  "v4_03_cage_hex.stl": {
+   "watertight": true,
+   "bodies": 1,
+   "vol_cm3": 89.7,
+   "bbox": [
+    117.2,
+    117.2,
+    94.6
+   ]
+  },
+  "v4_04_clamp_ring_cloth0.6mm_print2x.stl": {
+   "watertight": true,
+   "bodies": 1,
+   "vol_cm3": 6.48,
+   "bbox": [
+    113.2,
+    113.2,
+    6.0
+   ]
+  },
+  "v4_04_clamp_ring_cloth1.0mm_print2x.stl": {
+   "watertight": true,
+   "bodies": 1,
+   "vol_cm3": 5.94,
+   "bbox": [
+    112.7,
+    112.7,
+    6.0
+   ]
+  },
+  "v4_04_clamp_ring_cloth1.4mm_print2x.stl": {
+   "watertight": true,
+   "bodies": 1,
+   "vol_cm3": 5.41,
+   "bbox": [
+    112.2,
+    112.2,
+    6.0
+   ]
+  },
+  "v4_05_test_coupon_cage_bottom_slice.stl": {
+   "watertight": true,
+   "bodies": 1,
+   "vol_cm3": 34.85,
+   "bbox": [
+    117.2,
+    117.2,
+    10.4
+   ]
+  },
+  "v4_06_test_clamp_ring_cloth1.0_looser_i0.25.stl": {
+   "watertight": true,
+   "bodies": 1,
+   "vol_cm3": 5.73,
+   "bbox": [
+    112.5,
+    112.5,
+    6.0
+   ]
+  },
+  "v4_06_test_clamp_ring_cloth1.0_nominal_i0.35.stl": {
+   "watertight": true,
+   "bodies": 1,
+   "vol_cm3": 5.94,
+   "bbox": [
+    112.7,
+    112.7,
+    6.0
+   ]
+  },
+  "v4_06_test_clamp_ring_cloth1.0_tighter_i0.45.stl": {
+   "watertight": true,
+   "bodies": 1,
+   "vol_cm3": 6.16,
+   "bbox": [
+    112.9,
+    112.9,
+    6.0
+   ]
+  }
+ },
+ "ring_hood": {
+  "locked_nominal": 0.0,
+  "hanging_on_roof_dz-0.2": 0.162,
+  "hanging_dz-0.25": 5.907,
+  "bump_preload_overlap_locked(expected>0)": 11.701,
+  "insertion_path_max": 0.0,
+  "twist_path_max": 0.0,
+  "twist_path_bump_ride_overlap(expected>0, arm deflects)": 34.998,
+  "detent_turnback_-2deg(expected>0)": 16.36,
+  "detent_turnback_-4deg(expected>0)": 41.887,
+  "detent_turnback_lifted_1.4mm_-3deg(expected>0)": 2.176,
+  "overtravel_+2deg(expected>0, slot end)": 53.568,
+  "hood_top_to_ceiling_when_lifted_mm": 0.35
+ },
+ "cage_hood": {
+  "locked": 0.0,
+  "hanging_dz-0.05": 1.856,
+  "insertion_path_max": 0.0,
+  "twist_path_max": 0.0,
+  "detent_turnback_-2deg(expected>0)": 11.104,
+  "detent_turnback_lifted_1.4_-3deg(expected>0)": 1.883,
+  "cage_top_to_hood_bevel_gap_locked_mm": 3.2,
+  "cage_top_to_hood_bevel_gap_lifted_mm(>cloth 1.4)": 1.45
+ },
+ "other": {
+  "cage_vs_homepod": 0.0,
+  "hood_vs_homepod": 0.0,
+  "ring_vs_power": 0.0,
+  "hood_vs_power": 0.0,
+  "cage_vs_ring": 0.0,
+  "homepod_passes_cage_lugs_clearance_d_mm": 1.1,
+  "acoustic_gap_mm": 15.0,
+  "hp_top_below_window_zone_top_mm": 10.7
+ },
+ "clamp": {
+  "0.6": {
+   "interference": 0.2,
+   "cloth_gap_mm": 0.4,
+   "inner_clr_mm": 0.1,
+   "ring_radial_mm": 3.2,
+   "bottom_groove_collision": 0.0,
+   "top_groove_collision": 0.0,
+   "cloth_squeeze_pct": 33.0
+  },
+  "1.0": {
+   "interference": 0.35,
+   "cloth_gap_mm": 0.65,
+   "inner_clr_mm": 0.1,
+   "ring_radial_mm": 2.95,
+   "bottom_groove_collision": 0.0,
+   "top_groove_collision": 0.0,
+   "cloth_squeeze_pct": 35.0
+  },
+  "1.4": {
+   "interference": 0.5,
+   "cloth_gap_mm": 0.9,
+   "inner_clr_mm": 0.1,
+   "ring_radial_mm": 2.7,
+   "bottom_groove_collision": 0.0,
+   "top_groove_collision": 0.0,
+   "cloth_squeeze_pct": 36.0
+  }
+ },
+ "overhangs_(down faces steeper than 46.1deg from vertical, bed excluded)": {
+  "v4_01_ceiling_ring.stl": {
+   "overhang_area_mm2": 0.0,
+   "worst_deg_from_vertical": null,
+   "flat_down_area_mm2": 0.0,
+   "max_flat_down_span_mm": 0.0
+  },
+  "v4_02_hood_reflector.stl": {
+   "overhang_area_mm2": 0.0,
+   "worst_deg_from_vertical": null,
+   "flat_down_area_mm2": 0.0,
+   "max_flat_down_span_mm": 0.0
+  },
+  "v4_03_cage_hex.stl": {
+   "overhang_area_mm2": 0.0,
+   "worst_deg_from_vertical": null,
+   "flat_down_area_mm2": 0.0,
+   "max_flat_down_span_mm": 0.0
+  },
+  "v4_04_clamp_ring_cloth0.6mm_print2x.stl": {
+   "overhang_area_mm2": 0.0,
+   "worst_deg_from_vertical": null,
+   "flat_down_area_mm2": 0.0,
+   "max_flat_down_span_mm": 0.0
+  },
+  "v4_04_clamp_ring_cloth1.0mm_print2x.stl": {
+   "overhang_area_mm2": 0.0,
+   "worst_deg_from_vertical": null,
+   "flat_down_area_mm2": 0.0,
+   "max_flat_down_span_mm": 0.0
+  },
+  "v4_04_clamp_ring_cloth1.4mm_print2x.stl": {
+   "overhang_area_mm2": 0.0,
+   "worst_deg_from_vertical": null,
+   "flat_down_area_mm2": 0.0,
+   "max_flat_down_span_mm": 0.0
+  },
+  "v4_05_test_coupon_cage_bottom_slice.stl": {
+   "overhang_area_mm2": 0.0,
+   "worst_deg_from_vertical": null,
+   "flat_down_area_mm2": 0.0,
+   "max_flat_down_span_mm": 0.0
+  },
+  "v4_06_test_clamp_ring_cloth1.0_looser_i0.25.stl": {
+   "overhang_area_mm2": 0.0,
+   "worst_deg_from_vertical": null,
+   "flat_down_area_mm2": 0.0,
+   "max_flat_down_span_mm": 0.0
+  },
+  "v4_06_test_clamp_ring_cloth1.0_nominal_i0.35.stl": {
+   "overhang_area_mm2": 0.0,
+   "worst_deg_from_vertical": null,
+   "flat_down_area_mm2": 0.0,
+   "max_flat_down_span_mm": 0.0
+  },
+  "v4_06_test_clamp_ring_cloth1.0_tighter_i0.45.stl": {
+   "overhang_area_mm2": 0.0,
+   "worst_deg_from_vertical": null,
+   "flat_down_area_mm2": 0.0,
+   "max_flat_down_span_mm": 0.0
+  }
+ }
+}

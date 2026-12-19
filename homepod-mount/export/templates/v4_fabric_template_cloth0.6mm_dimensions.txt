@@ -1,0 +1,14 @@
+Bespannstoff-Zuschnitt v4 – Stoffdicke 0.6 mm  (alle Maße in mm)
+=====================================================================
+Rechteck  LÄNGE 371.1  x  HÖHE 116.8
+  Länge  = Umfang auf Stoffmitte 370.1 + 1.0 Stoß-Zugabe (Stumpfstoß auf dem 12-mm-Naht-Steg)
+  Höhe   = 6.6 (in die untere Nut) + 2.8 (um die Unterkante) + 94.0 (sichtbar außen)
+           + 3.5 (über die 45°-Oberkante) + 10.0 (in die obere Nut)
+Markierlinien parallel zur langen Kante, gemessen von der UNTEREN Stoffkante:
+     6.6  Nutkante unten
+     9.4  Unterkante Käfig
+   103.4  Oberkante Käfig
+   106.9  Nutkante oben
+Fadenlauf / Musterlinie: parallel zur langen Kante (Maschenreihen laufen rund um den Zylinder).
+Klemmring: v4_04_clamp_ring_cloth0.6mm_print2x.stl  (Übermaß 0.20 mm radial)
+Zuschneiden mit Lineal: Rechteck 371.1 x 116.8 mit Rollschneider; Linien mit Kreide/Trickmarker anzeichnen.

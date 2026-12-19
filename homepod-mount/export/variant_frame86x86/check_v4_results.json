@@ -1,0 +1,53 @@
+{
+ "frame": 86.0,
+ "stl": {
+  "v4_frame86_01_ceiling_ring.stl": {
+   "watertight": true,
+   "bodies": 1,
+   "vol_cm3": 44.75,
+   "bbox": [
+    133.0,
+    130.4,
+    8.0
+   ]
+  },
+  "v4_frame86_02_hood_reflector.stl": {
+   "watertight": true,
+   "bodies": 1,
+   "vol_cm3": 84.2,
+   "bbox": [
+    142.2,
+    142.2,
+    38.4
+   ]
+  }
+ },
+ "ring_hood": {
+  "locked_nominal": 0.0,
+  "hanging_on_roof_dz-0.2": 0.18,
+  "hanging_dz-0.25": 6.138,
+  "bump_preload_overlap_locked(expected>0)": 11.707,
+  "insertion_path_max": 0.0,
+  "twist_path_max": 0.0,
+  "twist_path_bump_ride_overlap(expected>0, arm deflects)": 34.998,
+  "detent_turnback_-2deg(expected>0)": 17.291,
+  "detent_turnback_-4deg(expected>0)": 44.17,
+  "detent_turnback_lifted_1.4mm_-3deg(expected>0)": 2.278,
+  "overtravel_+2deg(expected>0, slot end)": 56.513,
+  "hood_top_to_ceiling_when_lifted_mm": 0.35
+ },
+ "overhangs_(down faces steeper than 46.1deg from vertical, bed excluded)": {
+  "v4_frame86_01_ceiling_ring.stl": {
+   "overhang_area_mm2": 0.0,
+   "worst_deg_from_vertical": null,
+   "flat_down_area_mm2": 0.0,
+   "max_flat_down_span_mm": 0.0
+  },
+  "v4_frame86_02_hood_reflector.stl": {
+   "overhang_area_mm2": 0.0,
+   "worst_deg_from_vertical": null,
+   "flat_down_area_mm2": 0.0,
+   "max_flat_down_span_mm": 0.0
+  }
+ }
+}

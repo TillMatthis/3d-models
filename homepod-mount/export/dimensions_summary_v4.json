@@ -1,0 +1,181 @@
+{
+ "version": "4",
+ "frame_w": 80.0,
+ "fabric_t_nominal": 1.0,
+ "ring": {
+  "od": 123.4,
+  "od_over_lugs": 128.6,
+  "h": 8.0,
+  "bolt_circle_d": 109.0,
+  "lugs": {
+   "angs": [
+    60.0,
+    180.0,
+    300.0
+   ],
+   "arc": 20.0,
+   "radial": 2.6,
+   "tip_h": 2.0
+  },
+  "v_notch_depth": 1.2,
+  "v_notch_angs": [
+   134.0,
+   254.0,
+   374.0
+  ]
+ },
+ "ring_hood_lock": {
+  "twist": 25.0,
+  "pocket_drop": 1.75,
+  "anti_rotation_step": 1.55,
+  "roof_clr": 0.2,
+  "radial_slot_clr": 0.3,
+  "hood_fit_clr": 0.3,
+  "ceiling_gap": 2.1,
+  "ceiling_gap_hanging": 2.3,
+  "arm": {
+   "n": 3,
+   "length": 20.9,
+   "t": 2.0,
+   "h": 6.8,
+   "k_N_per_mm": 2.7,
+   "ride_deflection": 1.5,
+   "preload_deflection": 0.3,
+   "ride_force_N": 4.06,
+   "preload_force_N": 0.81,
+   "bending_stress_ride_MPa": 18.6,
+   "unlock_torque_Nm": 1.4
+  },
+  "slit_knee_z": -8.45
+ },
+ "cage_hood_lock": {
+  "twist": 25.0,
+  "pocket_drop": 1.75,
+  "anti_rotation_step": 1.55,
+  "lug_arc": 14.0,
+  "lug_radial": 1.8,
+  "lug_h_root": 4.8,
+  "lug_h_tip": 1.2,
+  "pocket_clr_per_side_mm": 0.15,
+  "bore_fit_clr": 0.3,
+  "bearing": "45 deg cone (self-centring)"
+ },
+ "hood": {
+  "od_top": 135.2,
+  "od_bottom": 119.2,
+  "visible_h": 17.3,
+  "blend_r": 6.0,
+  "wall": 3.2,
+  "floor": 3.2,
+  "spigot_d": 102.0,
+  "hood_extra": 1.34,
+  "band_wall": 5.6
+ },
+ "cage": {
+  "od": 117.2,
+  "cloth_od": 119.2,
+  "h": 94.56,
+  "bore_top": 102.6,
+  "lattice": {
+   "columns": 15,
+   "rows": 3,
+   "strut": 3.5,
+   "depth": 4.0,
+   "roof_deg": 50.0,
+   "n_windows": 74,
+   "open_area_window_zone": 0.652,
+   "open_area_cloth": 0.453,
+   "window_w": 21.0,
+   "window_h": 28.0
+  },
+  "seam_strip_w": 12.0,
+  "groove": {
+   "r_inner": 53.3,
+   "r_outer": 57.0,
+   "width": 3.7,
+   "depth": 6.5,
+   "top_groove_bottom_z": 82.46,
+   "wall_in": 2.0,
+   "wall_out": 1.6
+  },
+  "window_zone": [
+   11.15,
+   76.86
+  ]
+ },
+ "clamp": {
+  "h": 6.0,
+  "by_cloth": {
+   "0.6": {
+    "interference": 0.2,
+    "id": 106.8,
+    "od": 113.2,
+    "radial": 3.2
+   },
+   "1.0": {
+    "interference": 0.35,
+    "id": 106.8,
+    "od": 112.7,
+    "radial": 2.95
+   },
+   "1.4": {
+    "interference": 0.5,
+    "id": 106.8,
+    "od": 112.2,
+    "radial": 2.7
+   }
+  }
+ },
+ "fabric": {
+  "0.6": {
+   "cloth_t": 0.6,
+   "length": 371.1,
+   "height": 116.8,
+   "circumference": 370.1,
+   "seam_extra": 1.0,
+   "tuck_bottom": 6.6,
+   "wrap_bottom": 2.8,
+   "visible_outside": 94.0,
+   "wrap_top": 3.5,
+   "tuck_top": 10.0
+  },
+  "1.0": {
+   "cloth_t": 1.0,
+   "length": 372.3,
+   "height": 118.4,
+   "circumference": 371.3,
+   "seam_extra": 1.0,
+   "tuck_bottom": 6.6,
+   "wrap_bottom": 3.6,
+   "visible_outside": 94.0,
+   "wrap_top": 4.3,
+   "tuck_top": 10.0
+  },
+  "1.4": {
+   "cloth_t": 1.4,
+   "length": 373.6,
+   "height": 120.0,
+   "circumference": 372.6,
+   "seam_extra": 1.0,
+   "tuck_bottom": 6.6,
+   "wrap_bottom": 4.4,
+   "visible_outside": 94.0,
+   "wrap_top": 5.1,
+   "tuck_top": 10.0
+  }
+ },
+ "z": {
+  "reflector": -37.04,
+  "floor_top": -33.84,
+  "spigot_top": -28.04,
+  "hood_edge": -19.44,
+  "cage_top": -23.64,
+  "cage_bottom": -118.2,
+  "hp_top": -52.04,
+  "hp_bottom": -136.34
+ },
+ "acoustic_gap": 15.0,
+ "mount_drop": 119.2,
+ "total_drop": 136.3,
+ "hp_below_cage": 18.1
+}

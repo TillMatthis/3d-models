@@ -1,0 +1,601 @@
+[
+ {
+  "command": "solid.fillet",
+  "params": {
+   "edges": [
+    [
+     -104.71,
+     116.24,
+     0
+    ],
+    [
+     -89.6,
+     234.26,
+     0
+    ],
+    [
+     -49.62,
+     101.01,
+     0
+    ],
+    [
+     -92.74,
+     100.81,
+     0
+    ],
+    [
+     -94.02,
+     223,
+     0
+    ],
+    [
+     -101.19,
+     18,
+     -5
+    ],
+    [
+     -200,
+     9,
+     -5
+    ],
+    [
+     0.9,
+     9,
+     -5
+    ],
+    [
+     -200,
+     18,
+     1.5
+    ]
+   ],
+   "name": "AussenR09",
+   "body": "WangeR",
+   "radius": 0.9
+  }
+ },
+ {
+  "command": "solid.chamfer",
+  "params": {
+   "edges": [
+    [
+     -38.95,
+     118.5,
+     8
+    ],
+    [
+     -104.71,
+     116.24,
+     8
+    ],
+    [
+     -89.6,
+     234.26,
+     8
+    ],
+    [
+     -62.03,
+     18,
+     8
+    ],
+    [
+     -174.05,
+     18,
+     8
+    ],
+    [
+     -128.2,
+     18,
+     8
+    ],
+    [
+     -200,
+     9,
+     8
+    ],
+    [
+     -94.02,
+     223,
+     8
+    ],
+    [
+     -49.62,
+     101.01,
+     8
+    ],
+    [
+     -92.74,
+     100.81,
+     8
+    ]
+   ],
+   "name": "BettFase",
+   "body": "WangeR",
+   "distance": 0.8
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     -5.53646,
+     17.91221,
+     0.0
+    ],
+    "x_dir": [
+     -0.9396926207859083,
+     -0.3420201433256688,
+     0.0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "FrontRound"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     -3.05,
+     -0.05
+    ],
+    [
+     -2.0,
+     -0.2
+    ],
+    [
+     -2.0,
+     0
+    ],
+    [
+     -2.098,
+     0.0048
+    ],
+    [
+     -2.1951,
+     0.0192
+    ],
+    [
+     -2.2903,
+     0.0431
+    ],
+    [
+     -2.3827,
+     0.0761
+    ],
+    [
+     -2.4714,
+     0.1181
+    ],
+    [
+     -2.5556,
+     0.1685
+    ],
+    [
+     -2.6344,
+     0.227
+    ],
+    [
+     -2.7071,
+     0.2929
+    ],
+    [
+     -2.773,
+     0.3656
+    ],
+    [
+     -2.8315,
+     0.4444
+    ],
+    [
+     -2.8819,
+     0.5286
+    ],
+    [
+     -2.9239,
+     0.6173
+    ],
+    [
+     -2.9569,
+     0.7097
+    ],
+    [
+     -2.9808,
+     0.8049
+    ],
+    [
+     -2.9952,
+     0.902
+    ],
+    [
+     -3.0,
+     1.0
+    ],
+    [
+     -3.05,
+     1.0
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "distance": 400,
+   "direction": "positive",
+   "operation": "cut",
+   "targets": [
+    "WangeR"
+   ],
+   "name": "FrontRoundCut"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0.0,
+     18.0,
+     0.0
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1.0
+    ]
+   },
+   "name": "LedgeRound"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     0.9,
+     0.1
+    ],
+    [
+     0.9,
+     0.0
+    ],
+    [
+     0.8411,
+     -0.0019
+    ],
+    [
+     0.7825,
+     -0.0077
+    ],
+    [
+     0.7244,
+     -0.0173
+    ],
+    [
+     0.6671,
+     -0.0307
+    ],
+    [
+     0.6107,
+     -0.0478
+    ],
+    [
+     0.5556,
+     -0.0685
+    ],
+    [
+     0.5019,
+     -0.0928
+    ],
+    [
+     0.45,
+     -0.1206
+    ],
+    [
+     0.4,
+     -0.1517
+    ],
+    [
+     0.3521,
+     -0.186
+    ],
+    [
+     0.3066,
+     -0.2233
+    ],
+    [
+     0.2636,
+     -0.2636
+    ],
+    [
+     0.2233,
+     -0.3066
+    ],
+    [
+     0.186,
+     -0.3521
+    ],
+    [
+     0.1517,
+     -0.4
+    ],
+    [
+     0.1206,
+     -0.45
+    ],
+    [
+     0.0928,
+     -0.5019
+    ],
+    [
+     0.0685,
+     -0.5556
+    ],
+    [
+     0.0478,
+     -0.6107
+    ],
+    [
+     0.0307,
+     -0.6671
+    ],
+    [
+     0.0173,
+     -0.7244
+    ],
+    [
+     0.0077,
+     -0.7825
+    ],
+    [
+     0.0019,
+     -0.8411
+    ],
+    [
+     0.0,
+     -0.9
+    ],
+    [
+     -0.1,
+     -0.9
+    ],
+    [
+     -0.1,
+     0.1
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "distance": 1000,
+   "direction": "symmetric",
+   "operation": "new",
+   "body_name": "LedgeBead",
+   "name": "LedgeBeadX"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "x_dir": [
+     1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     1,
+     0
+    ]
+   },
+   "name": "T1"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     -600,
+     -600
+    ],
+    [
+     -118.51,
+     -600
+    ],
+    [
+     -118.51,
+     600
+    ],
+    [
+     -600,
+     600
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "distance": 1000,
+   "direction": "symmetric",
+   "operation": "cut",
+   "targets": [
+    "LedgeBead"
+   ],
+   "name": "T1Cut"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "x_dir": [
+     1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     1,
+     0
+    ]
+   },
+   "name": "T2"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     -103.22,
+     -600
+    ],
+    [
+     -20.83,
+     -600
+    ],
+    [
+     -20.83,
+     600
+    ],
+    [
+     -103.22,
+     600
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "distance": 1000,
+   "direction": "symmetric",
+   "operation": "cut",
+   "targets": [
+    "LedgeBead"
+   ],
+   "name": "T2Cut"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "x_dir": [
+     1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     1,
+     0
+    ]
+   },
+   "name": "T3"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     262.959,
+     -710.997
+    ],
+    [
+     -340.868,
+     947.996
+    ],
+    [
+     410.8857,
+     1221.6133
+    ],
+    [
+     1014.7127,
+     -437.3797
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "distance": 1000,
+   "direction": "symmetric",
+   "operation": "cut",
+   "targets": [
+    "LedgeBead"
+   ],
+   "name": "T3Cut"
+  }
+ },
+ {
+  "command": "solid.combine",
+  "params": {
+   "operation": "union",
+   "target": "WangeR",
+   "tools": [
+    "LedgeBead",
+    "LedgeBead (1)"
+   ]
+  }
+ }
+]

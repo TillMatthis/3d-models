@@ -1,0 +1,50 @@
+HomePod mini ceiling mount v4 - slicer-ready STLs (mm, already in print orientation, supports OFF everywhere)
+Anycubic Kobra S1, 0.4 mm nozzle, PETG.  German step-by-step manual: Montageanleitung_v4.pdf (in this zip).
+
+ALL PRINTED PARTS ARE NEW IN v4 - none of the v3.x parts fit (new V-notches in the ring, new J-pockets + spring arms
+in the hood, larger cage with face grooves, closed clamp rings). The ceiling holes (BC 109 / 116) stay valid.
+
+PRINT FIRST (folder test_print_first/, ~1 h):  v4_05_test_coupon_cage_bottom_slice.stl  + the 3 rings v4_06_test_clamp_ring_cloth1.0_*.stl
+   -> wrap a 30 x 375 mm cloth strip, press in "nominal" (0.35), judge: fits with firm thumb pressure, cloth does not
+      pull out = OK. Too loose -> "tighter" (0.45); too hard / wall bulges -> "looser" (0.25). Use the winner for 04.
+
+FILE                                              QTY  ORIENTATION (as exported)
+v4_01_ceiling_ring.stl                             1   ceiling face on the bed (lug undersides face up, lug tops 45 deg)
+v4_02_hood_reflector.stl                           1   reflector floor on the bed, lock band up
+v4_03_cage_hex.stl                                 1   seat/bottom on the bed (bottom groove opens onto the bed)
+v4_04_clamp_ring_cloth{0.6|1.0|1.4}mm_print2x.stl  2   flat (choose the file for your cloth thickness; default 1.0)
+v4_05_test_coupon_cage_bottom_slice.stl            1   as the cage
+v4_06_test_clamp_ring_cloth1.0_*.stl               1 each  flat
+variant_frame86x86/v4_frame86_01/02_*.stl          -   ring + hood for 86x86 frames (cage + clamp rings are the same)
+
+RING (01) and HOOD (02)
+- 0.20 mm layers, 5 walls (the 2.0 mm spring arms and the lugs print solid), 6/6 top/bottom, 40 % gyroid
+- nozzle 240-245 C, bed 80 C, part fan 20-40 % (less fan = better layer bond), outer wall 60 mm/s, rest <= 120 mm/s
+- elephant-foot compensation 0.15 mm, seam aligned/rear, dry filament, lid open
+- Hood spring arms: free at the top, the slit (0.7 mm) runs vertically and leaves the band under 45 deg - no support,
+  no bridge. The arms bend in the layer plane (strong direction). After printing check that each arm moves freely
+  (push the V-bump outwards with a fingernail: ~1.5 mm travel); if a hair of plastic welds the slit, run a cutter
+  blade through it. Do NOT use "ironing" or "arachne thin-wall fill" settings that might bridge the slit.
+- Ring: V-notches are full-height vertical V's - prints clean in any orientation; lugs as v3.1 (45 deg tops).
+
+CAGE (03) and COUPON (05)
+- 0.20 mm layers, 4 walls, 5/5 top/bottom, 30 % gyroid (bands only), nozzle 240 C, bed 80 C
+- part fan 30 %, overhang fan 80 % (window tops 50 deg, groove gable 45 deg, lug faces 45 deg, bore chamfer 45 deg)
+- outer wall 45 mm/s, inner 80 mm/s, first layer 25 mm/s, travel 250 mm/s
+- Anti-stringing (many islands): retraction 0.8 mm @ 40 mm/s, z-hop 0.2, avoid crossing walls ON, wipe ON, DRY PETG
+- Rotate in the slicer so the closed 12 mm GLUE STRIP (at +X, no windows) faces the back; seam position Back
+  -> the Z seam lands on the glue strip under the cloth seam.
+- Elephant-foot compensation 0.15 mm: the bottom groove (3.7 mm wide) opens onto the bed - check that its mouth is not
+  squeezed; a 0.4 mm 45 deg chamfer on the outer lip helps. No brim.
+
+CLAMP RINGS (04 / 06)
+- 0.16 mm layers, 3 walls, 100 % infill, 240 C, fan 40 %, 30 mm/s outer wall
+- XY hole/contour compensation 0 (the interference is only 0.2-0.5 mm!), elephant foot 0.1 mm
+- Always print the real rings with the SAME settings/filament as the test rings.
+
+OVERHANG CHECK (scripted on these STLs, check_v4.py): no downward face steeper than 46 deg from vertical on any part
+(tessellated 45 deg faces), no flat bridges (the former 0.3 mm slot-roof strips are now 45 deg corners).
+All STLs are watertight single bodies.
+
+WEIGHTS (PETG, approx. from volume x 1.27 g/cm3 x ~0.85 fill): ring ~45 g, hood ~80 g, cage ~95 g, clamp ring ~7 g each,
+coupon ~37 g.
