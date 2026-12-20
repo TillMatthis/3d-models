@@ -7,7 +7,7 @@
 | ![Rückansicht](renders/02_rear_three_quarter.png) | ![Explosionsansicht](renders/03_exploded_assembly.png) | ![Detail Senkung](renders/04_detail_counterbore.png) |
 
 **Ordner:** `src/` Skripte (`build_staender.py` erzeugt die Teile, `render.py` die Blender-Promo-Renders) · `export/` STEP + STL (v6) · `renders/` Produktbilder und Detailansichten.
-Hinweis: Die Skripte enthalten noch absolute Pfade aus der Arbeitsumgebung (`/workspace/ep-stand/...`), die ggf. angepasst werden müssen. Prüf- und Hilfsskripte, die unten unter „Dateien“ erwähnt sind, liegen nicht im Repo.
+Hinweis: Die Skripte nutzen Pfade relativ zum Projektordner (`export/` als Quelle, `renders/` als Ausgabe). Prüf- und Hilfsskripte, die unten unter „Dateien“ erwähnt sind, liegen nicht im Repo.
 
 > **Wichtig – welche Seite der Wange zeigt zum Gerät?**
 > **Die flache, durchgehend plane Seite, auf der der senkrechte Sackschlitz für die Strebe offen ist, zeigt zum Gerät (nach innen).**
@@ -23,7 +23,7 @@ Hinweis: Die Skripte enthalten noch absolute Pfade aus der Arbeitsumgebung (`/wo
 - **Kanten, die eine Hand berührt:** **R1**, auch die Ausschnittkanten durch die Dicke (außen, innen und außen an der Fußoberseite). Bettkanten wie bisher 45°-Fase 0,8.
 - **Streben** (`strebe` und `strebe_sidekick`): untere Längskanten **R1,5**; Zapfen und Passflächen unverändert.
 - Alle Funktionsmaße unverändert aus v5 (Peg-Löcher Ø5,1 / 5,5 × 5,1 auf d = 6,0, Außensenkung, Innenfase, 8-mm-Wangen, Fuß 18 hoch / 13 dick mit +5 außen, Schlitz 7,8 / Boden 3,5, Gummitaschen Ø10,4 × 1,0).
-- Bilder: `renders/ansichten_wange.png` (v6), `renders/vergleich_v5_v6.png`. Sicherung v5: `/workspace/ep-stand/staender_v5_backup/`, `/workspace/ep-stand/staender_v5.zip`.
+- Bilder: `renders/ansichten_wange.png` (v6), `renders/vergleich_v5_v6.png`. Ältere Versionen: siehe Git-Historie.
 
 Gebaut mit SolidCraft 0.56.0 (`solidcraft-cli`), v6: 15. Dezember 2026, Europe/Berlin.
 
@@ -183,7 +183,7 @@ Die Spannungen liegen weit unter der Streckgrenze von PETG (ca. 50 MPa). Details
 - Checkliste: `checklist_v4.txt`, Rundungscheck: `rundungscheck.txt`
 - Skripte: `geometry.py`, `pegcheck_v5.py`, `detail_senkung.py`, `build_staender.py`, `rounding.py` (+ `rounding_cheek_template.json`), `biegung.py`, `checklist_v4.py`, `rundungscheck.py`, `check_parts.py`, `kipp.py`, `make_images.py`, `detail_plot.py`, `overhang.py`, `mcp_inspect.py`
 - `test/`: Coupon-Teile (Schlitzblock 7,8 / 8,0 / 8,2, Gabelstück) und Coupon-Vorschau
-- Sicherungen vorheriger Versionen (nicht im Zip): `/workspace/ep-stand/staender_v4_backup/` (vor v5), `/workspace/ep-stand/staender_v3_backup/`, direkt vor der Umstellung auf runde Gummitaschen: `/workspace/ep-stand/staender_v3final_backup/`, vor dem durchgehenden Außen-Fuß: `/workspace/ep-stand/staender_v3pocket_backup/`, vor Fuß 18 mm und Rundungen: `/workspace/ep-stand/staender_v3_24mm_backup/`
+- Vorherige Versionen: siehe Git-Historie.
 
 ## Offene Punkte
 

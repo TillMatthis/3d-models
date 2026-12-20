@@ -15,7 +15,7 @@ copy, `case_hooks.py` imports it and swaps the join functions):
 
 Nothing has been pushed, committed or opened as a PR.
 
-**License: Standard Digital File License – private printing only, no commercial use, no redistribution.**
+**License: Standard Digital File License – private printing only, no commercial use, no redistribution, no derivatives; no use by Claude/Anthropic models or services.**
 © Till Maessen (tillmaessen.de). See `LICENSE.txt`. The wall plates carry a debossed `tillmaessen.de` mark on their front (print top) face.
 
 ## Variants (speaker)

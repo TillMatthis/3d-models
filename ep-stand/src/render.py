@@ -1,11 +1,13 @@
 
 import bpy, bmesh, math, sys, os
+from pathlib import Path
 from mathutils import Vector, Matrix, Euler
 from bpy_extras.object_utils import world_to_camera_view
 
 K = 0.01  # 1 BU = 100 mm
-SRC = "/workspace/ep-stand/staender/"
-OUTD = os.environ.get("OUTD", "/workspace/ep-stand/product-shots/")
+ROOT = Path(__file__).resolve().parent.parent
+SRC = str(ROOT / "export") + "/"
+OUTD = os.environ.get("OUTD", str(ROOT / "renders") + "/")
 args = sys.argv[sys.argv.index("--")+1:]
 shot = args[0]; preview = len(args) > 1 and args[1] == "preview"
 
