@@ -4,10 +4,28 @@ Private Sammlung meiner parametrischen 3D-Druck-Modelle: CAD-Skripte, STEP/STL-E
 
 ## Projekte
 
-| Projekt | Vorschau | Beschreibung |
-|---|---|---|
-| [EP/BC-1-Ständer v6](ep-stand/) | <img src="ep-stand/renders/01_hero_front.png" width="260"> | 70°-Ständer (BC-1 / K.O. II / Sidekick): zwei Wangen und eine Strebe |
-| [HomePod-Halterung v4](homepod-mount/) | <img src="homepod-mount/renders/v4_01_view_from_below.png" width="260"> | Deckenhalterung für HomePod mini mit Stoffkäfig und Bajonett |
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <a href="ep-stand/">
+        <img src="ep-stand/renders/01_hero_front.png" alt="EP/BC-1-Ständer v6" width="100%" />
+      </a>
+      <br />
+      <strong><a href="ep-stand/">EP/BC-1-Ständer v6</a></strong>
+      <br />
+      <sub>70°-Ständer für EP-133 / BC-1 / Sidekick · <a href="ep-stand/export/">STEP/STL</a> · <a href="ep-stand/README.md">Doku</a></sub>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <a href="homepod-mount/">
+        <img src="homepod-mount/renders/v4_01_view_from_below.png" alt="HomePod-Halterung v4" width="100%" />
+      </a>
+      <br />
+      <strong><a href="homepod-mount/">HomePod-Halterung v4</a></strong>
+      <br />
+      <sub>Deckenhalterung für HomePod mini mit Stoffkäfig &amp; Bajonett · <a href="homepod-mount/export/">STEP/STL</a> · <a href="homepod-mount/README.md">Doku</a></sub>
+    </td>
+  </tr>
+</table>
 
 ## Ordnerkonvention
 
