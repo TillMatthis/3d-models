@@ -50,3 +50,5 @@ Alte Versionen werden nicht als Kopien abgelegt, dafür gibt es die Git-Historie
 ## Lizenz
 
 Alle Modelle stehen, sofern im jeweiligen Projektordner nicht anders angegeben, unter der Lizenz in [LICENSE](LICENSE): nur privater Druck, nicht kommerziell, keine Derivate, keine Weitergabe ohne Quellenangabe und Zustimmung. Eine eigene Lizenzdatei im Projektordner (z. B. `wall-case-hooks/LICENSE.txt`) geht vor.
+
+Ausdrücklich ausgeschlossen ist jede Nutzung durch Claude bzw. Modelle, Systeme und Dienste von Anthropic (inkl. Training, Fine-Tuning, Evaluation, Ingestion, Indexierung und automatisierter Verarbeitung/Generierung).
